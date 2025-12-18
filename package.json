@@ -1,0 +1,23 @@
+{
+  "name": "low-level-design",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Low Level Design Learning Repository with TypeScript",
+  "devDependencies": {
+    "typescript": "^5.0.0",
+    "@types/node": "^20.10.0"
+  },
+  "scripts": {
+    "build": "tsc --build",
+    "clean": "tsc --build --clean",
+    "build:oop": "tsc -p oop_fundamental/abstraction && tsc -p oop_fundamental/aggregation && tsc -p oop_fundamental/association && tsc -p oop_fundamental/classes_and_objects && tsc -p oop_fundamental/composition && tsc -p oop_fundamental/encapsulation && tsc -p oop_fundamental/enums && tsc -p oop_fundamental/inheritance && tsc -p oop_fundamental/interfaces && tsc -p oop_fundamental/polymorphism",
+    "build:principles": "tsc -p design_principles",
+    "build:creational": "tsc -p design_patterns_creational",
+    "build:structural": "tsc -p design_patterns_structural",
+    "build:behavioral": "tsc -p design_patterns_behavioral",
+    "build:easy": "tsc -p lld_questions_easy",
+    "build:medium": "tsc -p lld_questions_medium",
+    "build:hard": "tsc -p lld_questions_hard",
+    "build:all": "npm run build:oop && npm run build:principles && npm run build:creational && npm run build:structural && npm run build:behavioral && npm run build:easy && npm run build:medium && npm run build:hard"
+  }
+}
